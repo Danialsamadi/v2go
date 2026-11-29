@@ -1,1 +1,1 @@
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.12:5269?security=reality&pbk=dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ&sid=9473acb8aaf08627&fp=chrome&sni=max.ru&type=tcp&headerType=none&host=max.ru&path=/#v2go%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20VLESS%20%7C%20482
+vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.12:5269?security=reality&pbk=dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ&sid=9473acb8aaf08627&fp=chrome&sni=max.ru&type=tcp&headerType=none&host=max.ru&path=/#v2go%20%7C%20%F0%9F%87%AA%F0%9F%87%AA%20EE%20%7C%20VLESS%20%7C%20140
