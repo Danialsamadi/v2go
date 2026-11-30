@@ -1,0 +1,1 @@
+vless://0beec9ba-b59c-506d-ab9f-6a408cbc8972@31.59.74.181:2443?flow=xtls-rprx-vision&security=reality&sni=tia.kunisosi.bid&fp=edge&pbk=G4eNHGX_1QXsdr-GfxHBEscXmIYLncUW82i4FUFvY2k&sid=70a75d07aa1d1c04#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%B1%20AL%20%7C%20VLESS%20%7C%20534
