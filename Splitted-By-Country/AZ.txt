@@ -1,1 +1,0 @@
-vless://24527e1f-e369-48f2-b992-678d98c8eaab@bak198.ramzshadi.ir:1010?mode=auto&path=%2F&security=reality&encryption=mlkem768x25519plus.native.0rtt.OXBjUbF7yAvHzJ46yQNyNLpKhg3p_ZQfzLbbXIQAJ1o&pbk=UKTup3JZ-Vg2J-hKvC9Oe8BQZPVzESKg6Dlh5-0DKBE&fp=chrome&type=xhttp&sni=play.google.com&sid=210cf428443b0d26#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%BF%20AZ%20%7C%20VLESS%20%7C%20329
