@@ -1,0 +1,2 @@
+vless://50414e45-4c5f-5a45-5553-3491f38fc8f6@172.67.209.246:443?encryption=none&fp=firefox&host=rezblheru5ds.8cznx9eeukls.workers.dev&path=/stream/PANEL_ZEUS/3491f38fc8f6/loc-0&security=tls&sni=rezblheru5ds.8cznx9eeukls.workers.dev&type=ws#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20VLESS%20%7C%20323
+vless://81fca083-427c-4832-b8c8-b6186ce544ee@212.115.103.143:443?security=tls&encryption=none&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=red.sorixset.ir#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20VLESS%20%7C%20588

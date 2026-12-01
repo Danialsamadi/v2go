@@ -1,1 +1,1 @@
-vless://e332f028-d343-5b44-8016-b3130f39e133@81.208.170.142:1500?security=reality&encryption=none&pbk=VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE&fp=random&type=grpc&sni=www.ebay.com&sid=775eb6408888248e#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%A6%20SA%20%7C%20VLESS%20%7C%20509
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@149.104.94.148:80?host=platform128.halalkhor.info&path=%2Fplatform128&security=none&type=ws#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%A6%20SA%20%7C%20VLESS%20%7C%20442
