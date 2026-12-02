@@ -1,1 +1,1 @@
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@bg.foldandflyhigh.com:443?type=ws&security=tls&sni=bg.foldandflyhigh.com&alpn=http%2F1.1&host=bg.foldandflyhigh.com&path=%2F#v2go%20%7C%20%F0%9F%87%A7%F0%9F%87%AA%20BE%20%7C%20TROJAN%20%7C%20744
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@muddy-frost-4e2d.vpnetwork3567.workers.dev:443?type=ws&security=tls&fp=chrome&host=muddy-frost-4e2d.vpnetwork3567.workers.dev&alpn=http/1.1#v2go%20%7C%20%F0%9F%87%A7%F0%9F%87%AA%20BE%20%7C%20TROJAN%20%7C%20315

@@ -1,1 +1,0 @@
-vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@149.104.94.148:80?host=platform128.halalkhor.info&path=%2Fplatform128&security=none&type=ws#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%A6%20SA%20%7C%20VLESS%20%7C%20442
