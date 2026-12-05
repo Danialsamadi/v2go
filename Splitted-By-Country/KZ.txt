@@ -1,1 +1,1 @@
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443?path=%2Fvless%2F&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#v2go%20%7C%20%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%7C%20VLESS%20%7C%20245
+vless://9f8eb995-e392-41e8-94c4-ba8d84c96030@185.224.210.89:443?encryption=none&security=reality&sni=google.com&fp=chrome&pbk=UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg&sid=31&packetEncoding=xudp#v2go%20%7C%20%F0%9F%87%B0%F0%9F%87%BF%20KZ%20%7C%20VLESS%20%7C%20559

@@ -1,2 +1,1 @@
-vless://674a9b19-5c04-4041-a453-135d41eb8aae@Support.zoom.us:80?path=/@Mr_crazy_Heart_Hacker&security=none&encryption=none&host=LK-FREE.crazyhearthacker.store&type=ws#v2go%20%7C%20%F0%9F%87%B1%F0%9F%87%B0%20LK%20%7C%20VLESS%20%7C%20203
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.30.133:8080?host=free.nadun.store&path=/&type=ws#v2go%20%7C%20%F0%9F%87%B1%F0%9F%87%B0%20LK%20%7C%20VLESS%20%7C%20204
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.30.133:8080?host=free.nadun.store&path=%2F&type=ws#v2go%20%7C%20%F0%9F%87%B1%F0%9F%87%B0%20LK%20%7C%20VLESS%20%7C%2055
