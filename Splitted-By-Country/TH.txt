@@ -1,0 +1,1 @@
+vless://fdc365c0-74bf-4b7e-960c-21f5975127be@aisplay.ais.co.th:80?type=ws&path=%2Fatm&host=d3saayob5cvi7l.cloudfront.net&sni=aisplay.ais.co.th#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%AD%20TH%20%7C%20VLESS%20%7C%20330
