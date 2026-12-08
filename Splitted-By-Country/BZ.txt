@@ -1,0 +1,1 @@
+vless://fc8c97f4-2864-4ded-9c16-c0393c49831a@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.hefil40378.workers.dev&path=/FVY1GD1e5FxKmN08&security=tls&sni=worker3.hefil40378.workers.dev&type=ws#v2go%20%7C%20%F0%9F%87%A7%F0%9F%87%BF%20BZ%20%7C%20VLESS%20%7C%20536

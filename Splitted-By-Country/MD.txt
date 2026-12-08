@@ -1,0 +1,1 @@
+vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?encryption=none&security=reality&sni=jitsi.cfdatasync.ru&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&sid=84049cca0dcba66b&fp=chrome&type=xhttp&path=/xmpp-websocket/&host=jitsi.cfdatasync.ru&mode=packet-up#v2go%20%7C%20%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20VLESS%20%7C%20479
