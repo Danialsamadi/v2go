@@ -1,1 +1,1 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#v2go%20%7C%20%F0%9F%87%AD%F0%9F%87%B7%20HR%20%7C%20VLESS%20%7C%20343
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#v2go%20%7C%20%F0%9F%87%AD%F0%9F%87%B7%20HR%20%7C%20VLESS%20%7C%20127

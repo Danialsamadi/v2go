@@ -1,1 +1,1 @@
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.67.66.177:8080?path=%2F&security=none&encryption=none&host=free.nadun.store&type=ws#v2go%20%7C%20%F0%9F%87%B1%F0%9F%87%B0%20LK%20%7C%20VLESS%20%7C%20381
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?type=ws&host=free.nadun.store&path=/#v2go%20%7C%20%F0%9F%87%B1%F0%9F%87%B0%20LK%20%7C%20VLESS%20%7C%20486
