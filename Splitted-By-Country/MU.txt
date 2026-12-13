@@ -1,0 +1,1 @@
+vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@45.198.0.190:2224?flow=xtls-rprx-vision&fp=randomized&pbk=YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0&security=reality&sid=cd&sni=www.nvidia.com&type=tcp#v2go%20%7C%20%F0%9F%87%B2%F0%9F%87%BA%20MU%20%7C%20VLESS%20%7C%2072
