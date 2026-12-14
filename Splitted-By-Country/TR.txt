@@ -1,1 +1,0 @@
-vless://e9756df6-c789-416d-b264-6d94035b9e17@196.240.5.28:443?mode=auto&security=tls&encryption=none&fp=firefox&type=xhttp&sni=e9756df6.ferrin.uk#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20VLESS%20%7C%20476
