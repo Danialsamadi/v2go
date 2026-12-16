@@ -1,4 +1,5 @@
-trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20TROJAN%20%7C%2099
-vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?encryption=none&host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&type=ws#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20VLESS%20%7C%20176
-trojan://UX82473651@glad-mallard.otter826.click:443?mux=1&allowInsecure=1&sni=glad-mallard.otter826.click#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20TROJAN%20%7C%20578
-trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20TROJAN%20%7C%20579
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?encryption=none&host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&type=ws#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20VLESS%20%7C%20503
+trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20TROJAN%20%7C%20717
+trojan://UX82473651@glad-mallard.otter826.click:443?mux=1&allowInsecure=1&sni=glad-mallard.otter826.click#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20TROJAN%20%7C%20757
+trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20TROJAN%20%7C%20758
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU%20%7C%20SS%20%7C%20776

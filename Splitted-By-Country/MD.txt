@@ -1,1 +1,0 @@
-vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?&security=reality&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&fp=chrome&sni=90ac46t.msk1.safetunn.shop&type=tcp&headerType=none&path=/#v2go%20%7C%20%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20VLESS%20%7C%20386
