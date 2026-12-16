@@ -1,0 +1,1 @@
+vless://ddba5bcc-f901-4188-bdb1-a1e725463763@31.58.191.140:8443?security=reality&sni=aws.amazon.com&fp=firefox&pbk=X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc&sid=75add29ad308a69f&packetEncoding=xudp#v2go%20%7C%20%F0%9F%87%AE%F0%9F%87%B7%20IR%20%7C%20VLESS%20%7C%20301
