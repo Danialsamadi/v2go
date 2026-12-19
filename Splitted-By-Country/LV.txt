@@ -1,2 +1,0 @@
-vless://c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd@82.41.162.98:443?security=reality&encryption=none&pbk=7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw&fp=chrome&type=tcp&sni=e842det.lv1.hopnode.icu&sid=0b33dbeefa773325#v2go%20%7C%20%F0%9F%87%B1%F0%9F%87%BB%20LV%20%7C%20VLESS%20%7C%20100
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?mode=auto&path=/lv&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#v2go%20%7C%20%F0%9F%87%B1%F0%9F%87%BB%20LV%20%7C%20VLESS%20%7C%20897
