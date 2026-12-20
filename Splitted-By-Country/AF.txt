@@ -1,1 +1,0 @@
-vless://011c99c3-b5f3-5558-bc88-59fc761a0431@irvn1-af.pingyab.ir:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=irvn1-af.pingyab.ir#v2go%20%7C%20%F0%9F%87%A6%F0%9F%87%AB%20AF%20%7C%20VLESS%20%7C%20127
