@@ -1,1 +1,0 @@
-vless://2e87dd5b-ca5b-4d8b-9bf0-0ed9dfa43da2@154.197.64.252:443?fp=firefox&host=worker3.hiyere5918.workers.dev&path=%2FLF5LdoZelHLG07nl&security=tls&sni=worker3.hiyere5918.workers.dev&type=ws#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%A8%20SC%20%7C%20VLESS%20%7C%20798
