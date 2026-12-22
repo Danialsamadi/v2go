@@ -1,1 +1,1 @@
-vless://------BanV2ray-----@176.117.107.117:6282?host=cloudflare.com&headerType=http&security=reality&pbk=VhyfnOF1CX3nlJEEyB8L3e3o25rTTSyOvWfjUppNFnc&fp=chrome&sni=cloudflare.com#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%AE%20SI%20%7C%20VLESS%20%7C%20276
+vless://-----------%42%61%6E%56%32%72%61%79----------@176.117.107.117:51737?mode=auto&security=reality&encryption=none&pbk=rE8SP-UksM1WIu_fegRQLzrtK1iZ75uu6Z7SRH6_G0o&host=xmfhlpy.com&fp=safari&type=xhttp&sni=xmfhlpy.com#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%AE%20SI%20%7C%20VLESS%20%7C%201361
