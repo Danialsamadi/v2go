@@ -1,0 +1,1 @@
+vless://16390237-db45-4698-989e-51c12d9327ad@45.194.66.117:9443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=sirnichki.online&pbk=t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo&sid=4de271fe8843f745&fp=chrome&spx=/#v2go%20%7C%20%F0%9F%87%B2%F0%9F%87%BA%20MU%20%7C%20VLESS%20%7C%20625
