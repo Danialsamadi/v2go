@@ -1,0 +1,1 @@
+vless://06f8e342-d637-490e-9cb4-f47e2a53563e@104.17.148.22:8443?encryption=none&security=tls&sni=tr63.msi-tech.ir&fp=chrome&alpn=http%2F1.1&insecure=0&allowInsecure=0&type=ws&host=tr63.msi-tech.ir&path=%2F#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%B7%20TR%20%7C%20VLESS%20%7C%20864
