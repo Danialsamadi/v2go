@@ -1,1 +1,1 @@
-vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@157.22.19.7:443?security=reality&sni=download.nvidia.com&fp=firefox&pbk=wcOBPSgoOKptWa9ZHpFpmbrPfLqobBNpCgLH88Ptjhk&type=xhttp&path=%2F&mode=auto#v2go%20%7C%20%F0%9F%87%A8%F0%9F%87%B3%20CN%20%7C%20VLESS%20%7C%201342
+trojan://43deb843e3f5da502d0b394995fc42d2@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&allowInsecure=1#v2go%20%7C%20%F0%9F%87%A8%F0%9F%87%B3%20CN%20%7C%20TROJAN%20%7C%201455
