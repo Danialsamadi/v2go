@@ -1,1 +1,1 @@
-vless://fc66f21f-419c-41ff-8753-2c4c96a29dfd@157.90.163.56:443/?type=ws&encryption=none&flow=&host=nam.node-37.ir&security=tls&sni=nam.node-37.ir&allowInsecure=1&fp=chrome#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%AE%20SI%20%7C%20VLESS%20%7C%201564
+vless://fc66f21f-419c-41ff-8753-2c4c96a29dfd@157.90.163.56:443/?type=ws&encryption=none&flow=&host=nam.node-37.ir&security=tls&sni=nam.node-37.ir&allowInsecure=1&fp=chrome#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%AE%20SI%20%7C%20VLESS%20%7C%201603
