@@ -1,0 +1,1 @@
+vless://027a77be-3507-48c5-bf61-ff4c38cdb5e0@35.229.169.241:443?flow=xtls-rprx-vision&fp=chrome&pbk=x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE&security=reality&sid=4f7bc5f8990f34c1&sni=www.intel.com#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20VLESS%20%7C%20947
