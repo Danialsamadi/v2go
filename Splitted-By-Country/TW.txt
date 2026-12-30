@@ -1,2 +1,0 @@
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0556@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20VLESS%20%7C%20975
-vless://e3c64d9b-ae65-4c95-b262-0821b77d0b69@35.236.181.93:443?security=reality&flow=xtls-rprx-vision&pbk=uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U&sid=af7c64&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=/#v2go%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20VLESS%20%7C%201533
