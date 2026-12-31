@@ -1,0 +1,1 @@
+vless://313d5e18-7c14-4c53-a87a-a20b64899b74@nl01.oasisv.su:443?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl01.oasisv.su&sid=e632bdae512b4ccc#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%A8%20SC%20%7C%20VLESS%20%7C%201452
