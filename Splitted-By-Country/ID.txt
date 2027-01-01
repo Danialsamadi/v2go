@@ -1,0 +1,1 @@
+vless://41a279e7-7547-452e-9d45-fc9ab2756a12@3.168.50.161:443?security=tls&sni=d1jcauqygny66c.cloudfront.net&type=httpupgrade&host=d1jcauqygny66c.cloudfront.net&path=%2Fupvless&allowInsecure=0&insecure=0#v2go%20%7C%20%F0%9F%87%AE%F0%9F%87%A9%20ID%20%7C%20VLESS%20%7C%201092
