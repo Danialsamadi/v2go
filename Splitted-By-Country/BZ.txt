@@ -1,1 +1,0 @@
-vless://a3942a63-819f-4a68-bbbd-ffccedb0abd9@45.135.235.255:443?security=tls&type=ws&path=%2FNxEvrDKOG7eWhZ20%3Fed%3D2560&host=worker3.wimat94374.workers.dev&packetEncoding=xudp&sni=worker3.wimat94374.workers.dev&fp=firefox#v2go%20%7C%20%F0%9F%87%A7%F0%9F%87%BF%20BZ%20%7C%20VLESS%20%7C%20880
